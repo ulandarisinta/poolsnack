@@ -273,7 +273,7 @@ Project ini disusun sebagai syarat kelulusan mata kuliah Rekayasa Perangkat Luna
 © 2025 Pool Snack System - Kelompok 6.
 Dibuat dengan ❤ dan ☕ untuk kemajuan teknologi billiard Indonesia.
 
------
+-------
 
 
 -----
